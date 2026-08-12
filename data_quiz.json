@@ -1,0 +1,905 @@
+{
+ "version": "1.0",
+ "questions": [
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, \"Kiểm tra của Đảng\" được định nghĩa như thế nào?",
+   "Là việc theo dõi, nắm bắt hoạt động của đối tượng kiểm tra để nhắc nhở kịp thời.",
+   "Là việc tổ chức đảng xem xét, đánh giá, kết luận về ưu điểm, khuyết điểm hoặc vi phạm (nếu có) của cấp uỷ, tổ chức đảng cấp dưới và đảng viên trong việc chấp hành chủ trương, quy định của Đảng, pháp luật của Nhà nước.",
+   "Là việc xử lý các sai phạm của đảng viên dựa trên quy định pháp luật.",
+   "Là hoạt động của cơ quan tư pháp đối với các đảng viên vi phạm pháp luật.",
+   1,
+   "Giải thích: Kiểm tra nhằm đánh giá việc chấp hành chủ trương, quy định của Đảng và pháp luật của Nhà nước. Trích dẫn: Khoản 3, Điều 3, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng Hình thức \"Giám sát của Đảng\" bao gồm những loại nào?",
+   "Giám sát thường xuyên và giám sát chuyên đề.",
+   "Giám sát định kỳ và giám sát đột xuất.",
+   "Giám sát bí mật và giám sát công khai.",
+   "Giám sát trực tiếp và giám sát gián tiếp.",
+   0,
+   "Giải thích: Quy định nêu rõ hai hình thức giám sát chủ yếu; giám sát chuyên đề có thể thực hiện thẩm tra, xác minh khi cần thiết. Trích dẫn: Khoản 4, Điều 3, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Đối tượng nào sau đây được xác định là \"Chủ thể\" kiểm tra, giám sát?",
+   "Chi bộ, đảng uỷ bộ phận, ban thường vụ đảng uỷ cơ sở, đảng uỷ cơ sở trở lên.",
+   "Uỷ ban kiểm tra các cấp.",
+   "Các ban đảng, văn phòng cấp uỷ (các cơ quan tham mưu, giúp việc cấp uỷ).",
+   "Tất cả các phương án trên.",
+   3,
+   "Giải thích: Quy định 21 mở rộng và xác định rõ các tổ chức đảng và cơ quan tham mưu đều là chủ thể thực hiện nhiệm vụ này. Trích dẫn: Khoản 5, Điều 3, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, \"Dấu hiệu vi phạm\" của tổ chức đảng, đảng viên được hiểu là khi nào?",
+   "Khi có thông tin, tài liệu, phản ánh đối chiếu thấy có dấu hiệu không tuân theo, không làm hoặc làm trái với chủ trương, quy định của Đảng, pháp luật Nhà nước.",
+   "Khi có đơn thư tố cáo nặc danh gửi đến cấp ủy.",
+   "Khi cán bộ bị cơ quan Công an triệu tập để làm rõ vụ việc.",
+   "Khi đảng viên không đi họp chi bộ quá 3 tháng.",
+   0,
+   "Giải thích: Đây là căn cứ quan trọng để chủ thể quyết định tiến hành cuộc kiểm tra khi có dấu hiệu vi phạm. Trích dẫn: Khoản 10, Điều 3, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Thời gian kiểm tra, giám sát của Đảng được tính như thế nào?",
+   "Tính theo ngày dương lịch bao gồm cả ngày nghỉ.",
+   "Tính theo ngày làm việc, 1 năm tính đủ 12 tháng.",
+   "Chỉ tính thời gian đoàn kiểm tra làm việc trực tiếp tại đơn vị.",
+   "Tùy theo quyết định của Trưởng đoàn kiểm tra.",
+   1,
+   "Giải thích: Cách tính này giúp phản ánh chính xác thời gian thực hiện nghiệp vụ thực tế của các đoàn/tổ. Trích dẫn: Khoản 21, Điều 3, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, nguyên tắc thi hành kỷ luật Đảng yêu cầu điều gì đối với tổ chức đảng và đảng viên vi phạm?",
+   "Phải được xử lý công minh, chính xác, kịp thời.",
+   "Tất cả tổ chức đảng, đảng viên đều bình đẳng trước kỷ luật, không có ngoại lệ.",
+   "Việc xử lý kỷ luật phải gắn với tăng cường giáo dục, quản lý.",
+   "Tất cả các phương án trên.",
+   3,
+   "Giải thích: Đây là những nguyên tắc cốt lõi đảm bảo tính nghiêm minh và giáo dục của kỷ luật Đảng. Trích dẫn: Khoản 4, 5, Điều 2 và Khoản 1, Điều 8, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, chi bộ có thẩm quyền quyết định hình thức kỷ luật nào đối với đảng viên chính thức?",
+   "Khiển trách, cảnh cáo.",
+   "Khiển trách, cảnh cáo, cách chức.",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   "Chỉ được đề nghị, không được quyết định.",
+   0,
+   "Giải thích: Chi bộ quyết định khiển trách, cảnh cáo đảng viên trong chi bộ (trừ cấp uỷ viên các cấp và cán bộ diện cấp uỷ cấp trên quản lý vi phạm nhiệm vụ do cấp trên giao). Trích dẫn: Khoản 1.1, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, đảng uỷ cơ sở có thẩm quyền quyết định kỷ luật \"Khai trừ\" trong trường hợp nào?",
+   "Khai trừ mọi đảng viên trong đảng bộ.",
+   "Được cấp uỷ có thẩm quyền uỷ quyền quyết định kết nạp đảng viên thì có quyền khai trừ (trừ cấp uỷ viên cùng cấp và cán bộ diện cấp uỷ cấp trên quản lý).",
+   "Khi đảng viên bị tòa án tuyên phạt tù chung thân.",
+   "Đảng uỷ cơ sở không có quyền khai trừ đảng viên.",
+   1,
+   "Giải thích: Thẩm quyền khai trừ của đảng uỷ cơ sở gắn liền với thẩm quyền được uỷ quyền kết nạp đảng viên. Trích dẫn: Khoản 1.4, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Ban thường vụ đảng ủy cấp trên trực tiếp cơ sở có thẩm quyền quyết định hình thức kỷ luật nào đối với đảng viên?",
+   "Các hình thức kỷ luật đối với đảng viên (trừ cấp uỷ viên cùng cấp và cán bộ diện cấp uỷ trên quản lý).",
+   "Quyết định khiển trách, cảnh cáo cấp uỷ viên cấp uỷ cơ sở.",
+   "Cả A và B đều đúng.",
+   "Chỉ được khiển trách và cảnh cáo.",
+   2,
+   "Giải thích: Ban thường vụ đảng ủy cấp trên trực tiếp cơ sở có thẩm quyền kỷ luật đảng viên thuộc quyền và cấp uỷ viên cấp dưới trực tiếp ở mức khiển trách, cảnh cáo. Trích dẫn: Khoản 1.5, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, \"Cơ quan kiểm soát tài sản, thu nhập của Đảng\" là cơ quan nào?",
+   "Văn phòng cấp ủy các cấp.",
+   "Ban Tổ chức cấp ủy các cấp.",
+   "Uỷ ban kiểm tra cấp uỷ cấp trên trực tiếp cơ sở trở lên.",
+   "Thanh tra Nhà nước cùng cấp.",
+   2,
+   "Giải thích: UBKT từ cấp trên trực tiếp cơ sở trở lên chịu trách nhiệm kiểm soát việc kê khai và biến động tài sản của đảng viên thuộc diện quản lý. Trích dẫn: Khoản 12, Điều 3 và Khoản 5.3, Điều 7, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, khi đảng viên vi phạm pháp luật đến mức phải truy cứu trách nhiệm hình sự thì tổ chức đảng xử lý như thế nào?",
+   "Đợi tòa án tuyên án rồi mới xử lý kỷ luật Đảng.",
+   "Kỷ luật Đảng trước rồi mới chuyển sang cơ quan pháp luật.",
+   "Phải chuyển cơ quan có thẩm quyền giải quyết, không được xử lý nội bộ.",
+   "Chỉ xử lý kỷ luật Đảng nếu vi phạm đó không nghiêm trọng.",
+   2,
+   "Giải thích: Đảm bảo mọi vi phạm pháp luật đều được xử lý đồng bộ và nghiêm minh theo pháp luật. Trích dẫn: Khoản 2, Điều 8, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thẩm quyền quyết định hình thức kỷ luật đối với Ủy viên Ban Chấp hành Trung ương Đảng (kể cả Ủy viên Bộ Chính trị, Ban Bí thư) thuộc về cấp nào?",
+   "Ủy ban Kiểm tra Trung ương.",
+   "Ban Bí thư.",
+   "Bộ Chính trị.",
+   "Ban Chấp hành Trung ương Đảng.",
+   3,
+   "Giải thích: Ban Chấp hành Trung ương là cấp cao nhất và quyết định kỷ luật đối với các thành viên của mình. Trích dẫn: Khoản 1.10, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, một đảng viên vi phạm trong thời gian mang thai, nghỉ thai sản hoặc nuôi con dưới bao nhiêu tháng tuổi thì chưa xem xét kỷ luật?",
+   "Dưới 6 tháng.",
+   "Dưới 12 tháng.",
+   "Dưới 18 tháng.",
+   "Dưới 24 tháng.",
+   1,
+   "Giải thích: Đây là quy định nhân văn nhằm bảo vệ quyền lợi của phụ nữ và trẻ em (trừ trường hợp vi phạm đặc biệt nghiêm trọng). Trích dẫn: Khoản 7, Điều 8, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, sau bao lâu kể từ ngày công bố quyết định kỷ luật (trừ hình thức khai trừ đối với đảng viên và giải tán đối với tổ chức đảng), nếu đảng viên không tái phạm thì quyết định kỷ luật đương nhiên chấm dứt hiệu lực?",
+   "6 tháng.",
+   "12 tháng.",
+   "24 tháng.",
+   "Không bao giờ chấm dứt.",
+   1,
+   "Giải thích: Thời hạn 1 năm là khoảng thời gian để đảng viên sửa chữa khuyết điểm; sau thời gian này vi phạm cũ không còn tính để tính tái phạm. Trích dẫn: Khoản 9, Điều 15, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thẩm quyền giải quyết khiếu nại kỷ luật Đảng lần đầu đối với quyết định của UBKT cấp cơ sở thuộc về:",
+   "Đảng uỷ cơ sở.",
+   "Ban thường vụ cấp uỷ cùng cấp.",
+   "Uỷ ban kiểm tra cấp huyện.",
+   "Ban Tổ chức cấp ủy.",
+   1,
+   "Giải thích: Ban thường vụ cấp uỷ cùng cấp là cấp giải quyết khiếu nại lần đầu đối với các hình thức kỷ luật do UBKT cấp cơ sở giải quyết. Trích dẫn: Khoản 2, Điều 23, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, sau khi giải quyết xong tố cáo, trong thời hạn bao nhiêu ngày kể từ ngày ban hành thông báo kết luận giải quyết tố cáo, tổ chức đảng có thẩm quyền phải thông báo cho người tố cáo biết kết quả bằng hình thức thích hợp?",
+   "05 ngày.",
+   "07 ngày.",
+   "10 ngày.",
+   "15 ngày.",
+   2,
+   "Giải thích: Quy định nêu rõ quy trình hậu giải quyết tố cáo nhằm đảm bảo quyền lợi của người tố cáo. Sau khi đã có thông báo kết luận chính thức, tổ chức đảng chịu trách nhiệm giải quyết có thời hạn tối đa là 10 ngày để thực hiện việc thông báo kết quả này cho người đã gửi đơn tố cáo biết."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thời hạn giải quyết tố cáo đối với cấp tỉnh, thành uỷ trực thuộc Trung ương trở xuống là bao nhiêu ngày?",
+   "Chậm nhất 30 ngày.",
+   "Chậm nhất 45 ngày.",
+   "Chậm nhất 60 ngày.",
+   "Chậm nhất 90 ngày.",
+   2,
+   "Giải thích: Thời hạn này bắt đầu tính từ ngày ký quyết định giải quyết tố cáo; trường hợp phức tạp có thể gia hạn. Trích dẫn: Khoản 2, Điều 18, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thẩm quyền đình chỉ sinh hoạt đảng của đảng viên thuộc về tổ chức đảng nào?",
+   "Tổ chức đảng có thẩm quyền khai trừ đối với đảng viên đó.",
+   "Chi bộ nơi đảng viên sinh hoạt.",
+   "Ủy ban kiểm tra cùng cấp.",
+   "Ban Tổ chức cấp ủy quản lý hồ sơ.",
+   0,
+   "Giải thích: Đình chỉ sinh hoạt là biện pháp khẩn cấp, do tổ chức có quyền khai trừ quyết định. Trích dẫn: Khoản 2.1, Điều 28, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, khi đảng viên bị truy nã, bị tạm giam hoặc bị tòa án tuyên phạt từ cải tạo không giam giữ trở lên thì xử lý thế nào?",
+   "Cách chức tất cả chức vụ.",
+   "Cảnh cáo.",
+   "Khai trừ ra khỏi Đảng.",
+   "Xóa tên trong danh sách đảng viên.",
+   2,
+   "Giải thích: Đây là trường hợp vi phạm pháp luật nghiêm trọng, không cần thực hiện đầy đủ các bước quy trình thông thường. Trích dẫn: Khoản 3, Điều 16, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trường hợp tổ chức đảng cấp dưới không xem xét, xử lý hoặc xử lý không đúng hành vi vi phạm thì cấp trên làm gì?",
+   "Yêu cầu cấp dưới làm lại quy trình.",
+   "Tổ chức đảng có thẩm quyền cấp trên xem xét, xử lý kỷ luật; đồng thời xem xét trách nhiệm của tổ chức đảng cấp dưới và người đứng đầu tổ chức đảng đó.",
+   "Chỉ phê bình rút kinh nghiệm tổ chức đảng cấp dưới.",
+   "Báo cáo lên Ban Chấp hành Trung ương xin ý kiến.",
+   1,
+   "Giải thích: Đây là quy định nhằm tăng cường kỷ cương, tránh tình trạng bao che, né tránh ở cấp dưới. Trích dẫn: Khoản 2.5, Điều 12, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Uỷ ban kiểm tra được lập từ cấp nào trở lên?",
+   "Chi bộ.",
+   "Đảng uỷ cơ sở.",
+   "Đảng uỷ cấp trên trực tiếp cơ sở.",
+   "Tỉnh uỷ, Thành uỷ.",
+   1,
+   "Giải thích: UBKT là tổ chức đảng được lập từ cấp cơ sở trở lên, do cấp uỷ cùng cấp bầu hoặc cấp trên chỉ định trong trường hợp đặc biệt. Trích dẫn: Khoản 1.1, Điều 7, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Nhiệm kỳ hoạt động của Uỷ ban kiểm tra được tính như thế nào?",
+   "Tính theo nhiệm kỳ của cấp uỷ cùng cấp.",
+   "Cố định 5 năm một lần.",
+   "Do Thường trực cấp ủy cùng cấp quy định.",
+   "Tùy thuộc vào thời điểm kiện toàn nhân sự.",
+   0,
+   "Giải thích: UBKT khoá mới bắt đầu điều hành công việc ngay sau khi được bầu và nhận bàn giao từ khoá trước. Trích dẫn: Điểm b, Khoản 1.1, Điều 7, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Ủy ban kiểm tra đảng ủy cấp trên trực tiếp cơ sở có thẩm quyền quyết định hình thức kỷ luật nào đối với cấp uỷ viên cấp uỷ cơ sở?",
+   "Khiển trách, cảnh cáo.",
+   "Khiển trách, cảnh cáo, cách chức.",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   "Chỉ được thẩm tra và đề nghị cấp uỷ cùng cấp quyết định.",
+   0,
+   ", Giải thích: Ủy ban kiểm tra đảng ủy cấp trên trực tiếp cơ sở được quyền quyết định khiển trách, cảnh cáo cấp uỷ viên cấp uỷ cơ sở và cán bộ thuộc diện cấp uỷ cơ sở quản lý nhưng không phải là cấp uỷ viên cùng cấp (của cấp trên trực tiếp đó).Trích dẫn: Khoản 2.2, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, khi tiến hành công tác kiểm tra, giám sát, UBKT được sử dụng biện pháp nào sau đây?",
+   "Ghi âm, ghi hình; niêm phong hồ sơ, tài liệu.",
+   "Yêu cầu cơ quan chức năng phong toả tài khoản, kê biên tài sản.",
+   "Tạm hoãn xuất cảnh theo quy định pháp luật.",
+   "Tất cả các phương án trên.",
+   3,
+   "Giải thích: Quy định 21 bổ sung các biện pháp nghiệp vụ mạnh mẽ để UBKT thực hiện hiệu quả nhiệm vụ phòng chống tham nhũng, tiêu cực. Trích dẫn: Điểm g, Khoản 1.3, Điều 7, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, cơ quan nào là cấp giải quyết khiếu nại kỷ luật cuối cùng đối với hình thức kỷ luật \"Khai trừ\" đảng viên do ban thường vụ cấp uỷ tỉnh, thành uỷ và đảng uỷ trực thuộc Trung ương giải quyết?",
+   "Uỷ ban Kiểm tra Trung ương.",
+   "Bộ Chính trị.",
+   "Ban Bí thư.",
+   "Ban Chấp hành Trung ương Đảng.",
+   2,
+   "Giải thích: Quy định phân cấp rõ ràng về thẩm quyền giải quyết khiếu nại cuối cùng để đảm bảo tính thống nhất. Theo đó, Ban Bí thư là cấp có thẩm quyền cao nhất và cuối cùng trong việc xem xét, giải quyết các khiếu nại đối với hình thức kỷ luật khai trừ đảng viên mà trước đó đã được ban thường vụ cấp uỷ cấp tỉnh (hoặc tương đương) giải quyết. Trích dẫn: Khoản 4, Điều 23, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, nội dung giám sát đối với đảng viên (kể cả cấp uỷ viên cùng cấp) theo Quy định 21 tập trung vào:",
+   "Việc chấp hành chủ trương, quy định của Đảng, pháp luật Nhà nước.",
+   "Việc thực hiện chức trách, nhiệm vụ, quyền hạn thuộc lĩnh vực phụ trách.",
+   "Việc giữ gìn đạo đức, lối sống và trách nhiệm nêu gương.",
+   "Tất cả các phương án trên.",
+   3,
+   "Giải thích: Giám sát đảng viên mang tính toàn diện để kịp thời uốn nắn, nhắc nhở và ngăn chặn vi phạm từ sớm. Trích dẫn: Khoản 2.2.2, Điều 5 (Phần giám sát), Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, các cơ quan tham mưu, giúp việc cấp uỷ có thẩm quyền kiểm tra đối với đối tượng nào?",
+   "Chi uỷ, chi bộ, cấp uỷ cấp dưới trực tiếp.",
+   "Đảng viên thuộc lĩnh vực phụ trách và các đối tượng do cấp uỷ giao.",
+   "Cả A và B đều đúng.",
+   "Chỉ kiểm tra cán bộ trong cơ quan mình.",
+   2,
+   "Giải thích: Ban Tổ chức, Ban Tuyên giáo... có quyền kiểm tra cấp dưới và đảng viên thuộc mảng chuyên môn mình quản lý. Trích dẫn: Khoản 1.1, Điều 5 (Phần kiểm tra), Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, khi phát hiện đối tượng ban hành văn bản trái quy định qua kiểm tra, giám sát, cấp ủy có thẩm quyền gì?",
+   "Quyết định bãi bỏ theo thẩm quyền.",
+   "Yêu cầu cơ quan có thẩm quyền sửa đổi, bổ sung, bãi bỏ, thu hồi văn bản đó.",
+   "Cả A và B đều đúng.",
+   "Chỉ được nhắc nhở rút kinh nghiệm.",
+   2,
+   "Giải thích: Đây là thẩm quyền mạnh mẽ để xử lý các văn bản sai trái, tránh lợi ích nhóm. Trích dẫn: Điểm e, Khoản 4.1, Điều 4, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thẩm quyền giải quyết khiếu nại cuối cùng đối với hình thức kỷ luật \"Khai trừ\" do UBKT Trung ương quyết định thuộc về:",
+   "Ban Bí thư.",
+   "Bộ Chính trị.",
+   "Ban Chấp hành Trung ương.",
+   "Hội nghị đại biểu toàn quốc.",
+   1,
+   "Giải thích: Bộ Chính trị là cấp giải quyết khiếu nại cuối cùng đối với hình thức khai trừ do UBKT Trung ương thực hiện. Trích dẫn: Khoản 5, Điều 23, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trường hợp đảng viên bị kỷ luật oan, sai thì tổ chức đảng phải thực hiện việc gì đầu tiên?",
+   "Xin lỗi công khai trên báo chí.",
+   "Thay đổi hoặc bãi bỏ quyết định đó, đồng thời tự phê bình, kiểm điểm, rút kinh nghiệm, nếu vi phạm đến mức phải xử lý kỷ luật thì cấp ủy hoặc ủy ban kiểm tra cấp trên xem xét, quyết định",
+   "Bồi thường thiệt hại về vật chất ngay lập tức.",
+   "Cách chức những người đã ký quyết định sai.",
+   1,
+   "Giải thích: Tổ chức đảng phải chủ động khắc phục sai sót và làm rõ trách nhiệm của các cá nhân liên quan đến việc ra quyết định sai. Trích dẫn: Khoản 8, Điều 8, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Đảng viên giữ nhiều chức vụ bị kỷ luật \"Cách chức\" thì xử lý như thế nào?",
+   "Cách chức vụ cao nhất.",
+   "Cách chức vụ đương nhiệm.",
+   "Cách chức một, một số hoặc tất cả các chức vụ tùy theo mức độ, tính chất vi phạm.",
+   "Chỉ cách chức vụ đảng, giữ nguyên chức vụ chính quyền.",
+   2,
+   "Giải thích: Việc cách chức phải tương xứng với vi phạm và chức trách liên quan đến sai phạm đó. Trích dẫn: Khoản 1, Điều 13, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, hình thức kỷ luật nào sau đây được áp dụng đối với đảng viên dự bị?",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   "Khiển trách, cảnh cáo, cách chức.",
+   "Khiển trách, cảnh cáo.",
+   "Cảnh cáo, cách chức, khai trừ.",
+   2,
+   "Giải thích: Đối với đảng viên dự bị, Đảng chỉ áp dụng hai hình thức kỷ luật là khiển trách và cảnh cáo.Trích dẫn: Khoản 3, Điều 9, Quy định số 21-QĐ/TW ngày 11/4/2026"
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, chi bộ có thẩm quyền quyết định những hình thức kỷ luật nào đối với đảng viên chính thức trong chi bộ (trừ trường hợp vi phạm nhiệm vụ do cấp trên giao)?",
+   "Khiển trách, cảnh cáo, cách chức.",
+   "Khiển trách, cảnh cáo.",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   "Tất cả các hình thức kỷ luật của Đảng.",
+   1,
+   "Chi bộ chỉ có thẩm quyền quyết định hai hình thức kỷ luật là khiển trách và cảnh cáo đối với đảng viên trong chi bộ vi phạm phẩm chất chính trị, tư tưởng, đạo đức, lối sống, \"tự diễn biến\", \"tự chuyển hoá\", sinh hoạt đảng, thực hiện nhiệm vụ do chi bộ giao, nhiệm vụ đảng viên (trừ nhiệm vụ cấp trên giao). Các hình thức nặng hơn như cách chức, khai trừ đối với cấp uỷ viên của chi bộ thì chi bộ chỉ có quyền đề nghị cấp có thẩm quyền xem xét, quyết định Trích dẫn: Khoản 1.1 và Điểm b, Khoản 1.1, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, đảng uỷ cơ sở có thẩm quyền quyết định hình thức kỷ luật \"Khai trừ\" trong trường hợp nào sau đây?",
+   "Đối với tất cả đảng viên trong đảng bộ khi vi phạm đặc biệt nghiêm trọng.",
+   "Đối với cấp uỷ viên cùng cấp vi phạm phẩm chất chính trị, đạo đức.",
+   "Khi đảng uỷ cơ sở được uỷ quyền quyết định kết nạp đảng viên (áp dụng đối với đảng viên không phải là cấp uỷ viên cùng cấp và đảng viên không là cán bộ thuộc diện cấp uỷ cấp trên quản lý).",
+   "Đối với cán bộ thuộc diện cấp uỷ cấp trên quản lý đang sinh hoạt tại đảng bộ.",
+   2,
+   "Đảng uỷ cơ sở thông thường quyết định khiển trách, cảnh cáo đảng viên và cách chức cấp uỷ viên cấp dưới. Tuy nhiên, nếu đảng uỷ cơ sở đó được cấp có thẩm quyền uỷ quyền quyết định kết nạp đảng viên thì họ mới có thêm thẩm quyền quyết định khai trừ đảng viên, nhưng phải loại trừ đối tượng là cấp uỷ viên cùng cấp và đảng viên là cán bộ thuộc diện cấp uỷ cấp trên quản lý. Trích dẫn: Khoản 1.4, Điều 10, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Câu 35: Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, đảng viên có quyền, trách nhiệm gì khi bị kiểm tra, giám sát?",
+   "Được báo cáo, giải trình và sử dụng bằng chứng có liên quan để bảo vệ mình.",
+   "Được bảo lưu ý kiến và đề nghị tổ chức đảng có thẩm quyền xem xét lại kết luận.",
+   "Không được sử dụng thiết bị ghi âm, ghi hình khi làm việc với đoàn kiểm tra.",
+   "Tất cả các phương án trên.",
+   3,
+   "Giải thích: Đảng viên có quyền tự bảo vệ mình nhưng phải tuân thủ nghiêm túc các quy định về bảo mật thông tin kiểm tra. Trích dẫn: Khoản 4.2, Điều 4 (Phần đối tượng), Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Uỷ ban Kiểm tra có quyền yêu cầu đảng viên báo cáo, cung cấp tài liệu về nội dung kiểm tra và phải:",
+   "Giữ bí mật nội dung thông tin, tài liệu đó.",
+   "Công khai ngay cho báo chí để dư luận giám sát.",
+   "Chuyển cho tất cả các ban đảng khác để cùng xem xét.",
+   "Yêu cầu đảng viên tự ký tên cam kết không được thay đổi lời khai.",
+   0,
+   "Giải thích: Đảm bảo tính khách quan và bảo mật của quy trình nghiệp vụ kiểm tra. Trích dẫn: Khoản 3.8.a, Điều 7, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "\"Kiểm tra tài chính đảng\" theo Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng bao gồm nội dung nào?",
+   "Việc quản lý, sử dụng tài chính, tài sản của cấp ủy.",
+   "Việc thu, nộp đảng phí.",
+   "Việc quản lý ngân sách nhà nước cấp cho các cơ quan Đảng.",
+   "Tất cả các phương án trên.",
+   3,
+   "Giải thích: Nội dung này đảm bảo sự minh bạch và kỷ cương trong quản lý tài sản công và quỹ đảng. Trích dẫn: Khoản 11, Điều 3 và Khoản 3.5.1, Điều 7, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Phiếu biểu quyết thi hành kỷ luật Đảng đối với đảng viên được thực hiện bằng hình thức:",
+   "Giơ tay biểu quyết.",
+   "Bỏ phiếu kín.",
+   "Biểu quyết qua phần mềm điện tử.",
+   "Chữ ký xác nhận vào biên bản.",
+   1,
+   "Giải thích: Đảm bảo sự dân chủ, khách quan và trung thực trong việc quyết định mức kỷ luật cá nhân. Trích dẫn: Điều 14; Khoản 1, Điều 26, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, cấp giải quyết khiếu nại kỷ luật Đảng cuối cùng đối với mọi hình thức kỷ luật là:",
+   "Bộ Chính trị.",
+   "Ban Bí thư.",
+   "Ban Chấp hành Trung ương Đảng.",
+   "Uỷ ban Kiểm tra Trung ương.",
+   2,
+   "Giải thích: Đối với các hình thức kỷ luật do Ban Bí thư, Bộ Chính trị quyết định thì Ban Chấp hành Trung ương là cấp giải quyết khiếu nại cuối cùng. Trích dẫn: Khoản 5, Điều 23, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng chính thức thay thế cho quy định nào sau đây?",
+   "Quy định số 22-QĐ/TW ngày 28/7/2021.",
+   "Quy định số 296-QĐ/TW ngày 30/5/2025.",
+   "Quy định số 30-QĐ/TW.",
+   "Cả A và B đều đúng.",
+   1,
+   "Giải thích: Quy định 21 là văn bản mới nhất, thay thế cho Quy định 296 của nhiệm kỳ khóa XIII. Trích dẫn: Điều 35, Quy định số 21-QĐ/TW ngày 11/4/2026."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Việc đình chỉ sinh hoạt đảng của đảng viên, đình chỉ sinh hoạt cấp uỷ của cấp uỷ viên nhằm mục đích chính là gì?",
+   "Để xử lý kỷ luật đảng viên đó ngay lập tức.",
+   "Để răn đe các đảng viên khác trong tổ chức.",
+   "Ngăn chặn hành vi gây trở ngại cho việc xem xét, kết luận của tổ chức đảng hoặc hành vi làm cho vi phạm trở nên nghiêm trọng hơn.",
+   "Để thay thế nhân sự mới vào vị trí đó.",
+   2,
+   "Giải thích: Đây là biện pháp phòng ngừa nghiệp vụ nhằm đảm bảo tính khách quan và hiệu quả của công tác kiểm tra.Trích dẫn: Khoản 1, Điều 27, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, đảng viên bị cơ quan pháp luật có thẩm quyền ra quyết định khởi tố, truy tố, tạm giam thì tổ chức đảng phải xử lý như thế nào về mặt sinh hoạt Đảng?",
+   "Yêu cầu đảng viên tự viết đơn xin tạm dừng sinh hoạt.",
+   "Phải ra quyết định đình chỉ sinh hoạt đảng.",
+   "Chỉ đình chỉ sinh hoạt đảng khi có bản án của tòa án.",
+   "Vẫn cho sinh hoạt đảng bình thường cho đến khi bị kết tội.",
+   1,
+   "Giải thích: Các trường hợp bị khởi tố, truy tố, tạm giam là căn cứ bắt buộc để đình chỉ sinh hoạt đảng. Trích dẫn: Khoản 2, Điều 27, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, khi đảng viên là cấp uỷ viên bị đình chỉ sinh hoạt đảng thì tư cách cấp ủy viên xử lý ra sao?",
+   "Vẫn được tham gia các cuộc họp cấp ủy nhưng không được biểu quyết.",
+   "Chỉ bị đình chỉ sinh hoạt đảng, không ảnh hưởng sinh hoạt cấp ủy.",
+   "Đương nhiên bị đình chỉ sinh hoạt cấp uỷ.",
+   "Do Thường trực cấp ủy cùng cấp xem xét quyết định riêng.",
+   2,
+   "Giải thích: Việc đình chỉ sinh hoạt đảng kéo theo việc đình chỉ mọi chức vụ và sinh hoạt trong cấp ủy. Trích dẫn: Khoản 2, Điều 27, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, tổ chức đảng có thẩm quyền quyết định đình chỉ hoạt động của một tổ chức đảng là:",
+   "Ủy ban kiểm tra cùng cấp.",
+   "Ban Tổ chức cấp ủy cấp trên trực tiếp.",
+   "Tổ chức đảng có thẩm quyền giải tán tổ chức đó.",
+   "Văn phòng cấp ủy quản lý con dấu.",
+   2,
+   "Giải thích: Thẩm quyền đình chỉ hoạt động gắn liền với thẩm quyền giải tán tổ chức đảng vi phạm. Trích dẫn: Điểm 1.1, Khoản 1, Điều 28, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trường hợp tổ chức đảng cấp dưới có đủ căn cứ phải đình chỉ sinh hoạt đảng của đảng viên, sinh hoạt cấp uỷ của cấp uỷ viên, đình chỉ chức vụ trong đảng, đình chỉ công tác hoặc đình chỉ hoạt động của tổ chức đảng nhưng không thực hiện thì tổ chức nào có quyền ra quyết định?",
+   "Chỉ có Ban Chấp hành Trung ương.",
+   "Tổ chức đảng cấp trên có thẩm quyền.",
+   "Cơ quan Công an đang điều tra vụ việc.",
+   "Không ai có quyền thay thế cấp ủy trực tiếp quản lý.",
+   1,
+   "Trích dẫn: Điểm 1.2, Khoản 1, Điều 28, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, tổ chức đảng nào có thẩm quyền quyết định đình chỉ sinh hoạt đảng, đình chỉ chức vụ, đình chỉ công tác của đảng viên?",
+   "Chi bộ nơi đảng viên sinh hoạt.",
+   "Ủy ban kiểm tra cơ sở.",
+   "Tổ chức đảng có thẩm quyền khai trừ đối với đảng viên đó.",
+   "Thủ trưởng cơ quan hành chính nơi đảng viên làm việc.",
+   2,
+   "Trích dẫn: Điểm 2.1, Khoản 2, Điều 28, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Uỷ ban kiểm tra đảng uỷ cấp trên trực tiếp cơ sở trở lên được quyền quyết định đình chỉ sinh hoạt đảng của đảng viên, đình chỉ sinh hoạt cấp uỷ của cấp uỷ viên cấp dưới trực tiếp khi nào?",
+   "Khi đảng viên có thái độ không tốt.",
+   "khi có đề nghị của tổ chức đảng hoặc bị khởi tố.",
+   "Khi đảng viên nợ đảng phí 3 tháng.",
+   "Khi đảng viên đi công tác nước ngoài dài hạn.",
+   1,
+   "Trích dẫn: Điểm 2.2, Khoản 2, Điều 28, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Thẩm quyền quyết định đình chỉ sinh hoạt cấp ủy của cấp ủy viên thuộc về:",
+   "Chi bộ nơi đảng viên sinh hoạt.",
+   "Ban Thường vụ cấp ủy cùng cấp.",
+   "Tổ chức đảng có thẩm quyền cách chức cấp uỷ viên đó.",
+   "Ủy ban kiểm tra Trung ương trong mọi trường hợp.",
+   2,
+   "Giải thích: Tương tự như sinh hoạt đảng, đình chỉ sinh hoạt cấp ủy do cấp có thẩm quyền cách chức quyết định. Trích dẫn: Điểm 3.1, Khoản 3, Điều 28, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trong trường hợp cần thiết hoặc khi có dấu hiệu vi phạm nghiêm trọng, ai có quyền tạm đình chỉ công tác đối với đảng viên là cán bộ cấp dưới?",
+   "Chủ nhiệm Ủy ban kiểm tra.",
+   "Người đứng đầu cấp ủy.",
+   "Trưởng Ban Tổ chức.",
+   "Tập thể Ban Thường vụ.",
+   1,
+   "Giải thích: Quy định trao quyền cho người đứng đầu cấp ủy ra quyết định tạm đình chỉ công tác cán bộ thuộc quyền khi có vi phạm nghiêm trọng.Trích dẫn: Khoản 4, Điều 28, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, sau khi kết thúc điều tra, nếu đảng viên không vi phạm hoặc vi phạm không đến mức cách chức thì xử lý chức vụ đã đình chỉ như thế nào?",
+   "Bổ nhiệm vào vị trí mới thấp hơn.",
+   "Yêu cầu đảng viên tự tìm vị trí mới.",
+   "Khôi phục lại chức vụ đã đình chỉ hoặc bố trí công tác khác.",
+   "Chấm dứt hợp đồng làm việc.",
+   2,
+   "Giải thích: Để đảm bảo quyền lợi hợp pháp của đảng viên khi được kết luận không sai phạm nghiêm trọng. Trích dẫn: Khoản 2, Điều 29, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trường hợp cơ quan Nhà nước đình chỉ chức vụ về chính quyền của đảng viên thì tổ chức đảng trong cơ quan đó phải thông báo cho ai?",
+   "Thông báo cho gia đình đảng viên.",
+   "Thông báo cho Ủy ban kiểm tra cùng cấp chậm nhất là 5 ngày.",
+   "Thông báo cho báo chí địa phương.",
+   "Không cần thông báo vì Đảng và chính quyền độc lập.",
+   1,
+   "Giải thích: Đảm bảo sự đồng bộ giữa kỷ luật chính quyền và kỷ luật đảng. Trích dẫn: Khoản 3, Điều 29, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trong thời gian bị đình chỉ sinh hoạt đảng, đảng viên có được lấy danh nghĩa chức vụ đã bị đình chỉ để điều hành công việc không?",
+   "Được, nếu công việc đó đang dang dở.",
+   "Được, nếu được cấp phó ủy quyền lại.",
+   "Không được.",
+   "Chỉ được lấy danh nghĩa để ký các văn bản tài chính.",
+   2,
+   "Giải thích: Đảng viên phải chấp hành nghiêm các yêu cầu và không được sử dụng danh nghĩa tổ chức, chức vụ đã bị đình chỉ. Trích dẫn: Khoản 4, Điều 29, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thời hạn đình chỉ sinh hoạt đảng đối với đảng viên (kể cả cấp uỷ viên), đình chỉ hoạt động của tổ chức đảng là bao nhiêu ngày? Có được gia hạn không?",
+   "30 ngày, được gia hạn 1 lần nhưng không quá 60 ngày.",
+   "60 ngày, được gia hạn 1 lần nhưng không quá 30 ngày.",
+   "90 ngày, được gia hạn 1 lần nhưng không quá 30 ngày.",
+   "180 ngày, không được gia hạn.",
+   2,
+   "Giải thích: Quy định khung thời gian cơ bản để các tổ chức đảng thực hiện thẩm tra, xác minh. Trích dẫn: Khoản 1, Điều 30, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trường hợp phải gia hạn đình chỉ sinh hoạt đảng thì tổng thời gian (kể cả gia hạn) không quá bao nhiêu ngày?",
+   "120 ngày.",
+   "150 ngày.",
+   "180 ngày.",
+   "1 năm.",
+   0,
+   "Giải thích: Có thể gia hạn 01 lần, nhưng tổng cộng không được vượt quá 120 ngày."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thời hạn đình chỉ sinh hoạt đảng đối với đảng viên bị khởi tố, truy tố, bị tạm giam được tính như thế nào?",
+   "Cố định 90 ngày.",
+   "Theo thời hạn quy định của pháp luật (kể cả gia hạn).",
+   "Do UBKT Trung ương quy định riêng cho từng vụ án.",
+   "Tính theo năm tài chính.",
+   1,
+   "Giải thích: Thời hạn đình chỉ đảng phải khớp với thời hạn áp dụng các biện pháp ngăn chặn của cơ quan pháp luật. Trích dẫn: Khoản 2, Điều 30, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, thủ trưởng cơ quan pháp luật phải thông báo bằng văn bản các quyết định khởi tố, tạm giam đảng viên đến cấp ủy quản lý trong thời hạn bao lâu?",
+   "Ngay lập tức.",
+   "Chậm nhất là 3 ngày.",
+   "Chậm nhất là 5 ngày.",
+   "Chậm nhất là 10 ngày.",
+   1,
+   "Giải thích: Đảm bảo tổ chức đảng nắm bắt kịp thời thông tin để ra các quyết định về sinh hoạt đảng. Trích dẫn: Khoản 3, Điều 30, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, khi đảng viên không còn bị tạm giam và không bị truy tố, cơ quan pháp luật phải thông báo cho cấp ủy quản lý trong thời hạn bao lâu?",
+   "Chậm nhất là 3 ngày.",
+   "Chậm nhất là 5 ngày.",
+   "Chậm nhất là 7 ngày.",
+   "Chậm nhất là 15 ngày.",
+   1,
+   "Giải thích: Để cấp ủy xem xét cho đảng viên trở lại sinh hoạt hoặc xử lý bước tiếp theo. Trích dẫn: Khoản 2, Điều 31, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, trường hợp đảng viên hết thời hạn tạm giam nhưng vẫn bị truy tố, xét xử thì tổ chức đảng xử lý sinh hoạt như thế nào?",
+   "Cho trở lại sinh hoạt đảng ngay.",
+   "Chưa quyết định cho trở lại sinh hoạt đảng, cấp uỷ.",
+   "Cho sinh hoạt đảng nhưng không cho sinh hoạt cấp ủy.",
+   "Xóa tên đảng viên khỏi danh sách ngay.",
+   1,
+   "Giải thích: Vì đảng viên vẫn đang trong quá trình tố tụng hình sự nên chưa đủ điều kiện phục hồi sinh hoạt. Trích dẫn: Khoản 2 (đoạn 2), Điều 31, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, tổ chức đảng nào có thẩm quyền ra quyết định cho đảng viên, cấp uỷ viên trở lại sinh hoạt, hoạt động?",
+   "Cấp ủy cấp trên trực tiếp của tổ chức ra quyết định đình chỉ.",
+   "Ủy ban kiểm tra Trung ương.",
+   "Tổ chức đảng nào quyết định đình chỉ thì tổ chức đó quyết định cho trở lại.",
+   "Do đảng viên tự đề nghị và chi bộ chấp thuận.",
+   2,
+   ". Trích dẫn: Điều 32, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Theo Quy định số 21-QĐ/TW ngày 11/4/2026 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng, Cơ quan nào có nhiệm vụ giúp cấp uỷ chuẩn bị văn bản, quyết định cho đảng viên trở lại sinh hoạt đảng thuộc thẩm quyền của cấp uỷ?",
+   "Ban Tổ chức cấp ủy.",
+   "Câu hỏi trắc nghiệm về Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm (gọi tắt là Quy định số 69-QĐ/TW)",
+   "Ủy ban kiểm tra.",
+   "Ban Tuyên giáo.",
+   2,
+   "Giải thích: UBKT là cơ quan chuyên môn tham mưu chính về các nghiệp vụ đình chỉ và cho đảng viên trở lại sinh hoạt. Trích dẫn: Điều 32, Quy định số 21-QĐ/TW."
+  ],
+  [
+   "Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, ban hành thay thế cho những văn bản nào sau đây?",
+   "Quy định số 07-QĐi/TW, ngày 28/8/2018 của Bộ Chính trị khoá XII về xử lý kỷ luật tổ chức đảng vi phạm và Quy định số 102-QĐ/TW, ngày 15/11/2017 của Bộ Chính trị khoá XII về xử lý kỷ luật đảng viên vi phạm;",
+   "Quy định số 22-QĐ/TW ngày 28/7/2021: Quy định về công tác kiểm tra, giám sát và kỷ luật của Đảng, Quy định số 24-QĐ/TW ngày 30/7/2021: Quy định về thi hành Điều lệ Đảng",
+   "Quy định số 37-QĐ/TW, ngày 25/10/2021 của Ban Chấp hành Trung ương về những điều đảng viên không được làm.",
+   "Quy định số 296-QĐ/TW, ngày 30/5/2025 của Ban Chấp hành Trung ương về công tác kiểm tra, giám sát và kỷ luật của Đảng.",
+   0,
+   "Giải thích: Căn cứ Điều 58, Quy định số 69-QĐ/TW: Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm thay thế Quy định số 07-QĐi/TW, ngày 28/8/2018 của Bộ Chính trị khoá XII về xử lý kỷ luật tổ chức đảng vi phạm và Quy định số 102-QĐ/TW, ngày 15/11/2017 của Bộ Chính trị khoá XII về xử lý kỷ luật đảng viên vi phạm."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, “Tổ chức đảng vi phạm” được hiểu như thế nào?",
+   "Là tổ chức đảng không tổ chức họp định kỳ 3 tháng.",
+   "Là tổ chức đảng không làm theo hoặc làm trái Cương lĩnh chính trị, Điều lệ Đảng, nghị quyết, chỉ thị, quy định, quyết định, quy chế, kết luận, hướng dẫn,… của Đảng (gọi chung là chủ trương, quy định của Đảng) và Hiến pháp, luật, pháp lệnh, nghị quyết, nghị định, thông tư, chỉ thị, quy định, quyết định,... của Nhà nước (gọi chung là pháp luật của Nhà nước).",
+   "Là tổ chức đảng có trên 50% đảng viên bị kỷ luật.",
+   "Là tổ chức đảng bị cấp ủy cấp trên trực tiếp phê bình bằng văn bản.",
+   1,
+   "Giải thích: Căn cứ khoản 1, Điều 3, Quy định số 69-QĐ/TW: Vi phạm của tổ chức đảng được quy định rõ là không làm theo hoặc làm trái chủ trương, quy định của Đảng, pháp luật của Nhà nước."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, trường hợp đảng viên vi phạm do chấp hành mệnh lệnh sai trái của cấp trên nhưng đã chủ động, kịp thời báo cáo bằng văn bản với tổ chức, cơ quan có thẩm quyền biết ý kiến, đề xuất của mình trước khi thực hiện thì xử lý thế nào?",
+   "Vẫn bị kỷ luật nhưng được giảm nhẹ.",
+   "Bị kỷ luật khiển trách.",
+   "Được miễn kỷ luật.",
+   "Chỉ bị phê bình nghiêm túc trước chi bộ.",
+   2,
+   "Giải thích: Căn cứ điểm e, khoản 14, Điều 2 Quy định số 69-QĐ/TW: Vi phạm do chấp hành chủ trương, quyết định, mệnh lệnh sai trái của tổ chức, cấp trên hoặc do bị ép buộc nhưng đã chủ động, kịp thời báo cáo bằng văn bản với tổ chức, cơ quan có thẩm quyền biết ý kiến, đề xuất của mình trước khi thực hiện thì được miễn kỷ luật."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, hình thức kỷ luật đối với tổ chức đảng vi phạm bao gồm:",
+   "Khiển trách, cảnh cáo, giải tán.",
+   "Khiển trách, cảnh cáo, cách chức.",
+   "Phê bình, cảnh cáo, xóa tên.",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   0,
+   "Giải thích: Căn cứ Khoản 1, Điều 7, Quy định số 69-QĐ/TW: Hình thức kỷ luật đối với tổ chức đảng: Khiển trách, cảnh cáo, giải tán."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, hình thức kỷ luật dành cho đảng viên chính thức gồm:",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   "Khiển trách, cảnh cáo, cách chức (nếu có chức vụ), khai trừ.",
+   "Khiển trách, cảnh cáo, xóa tên.",
+   "Cảnh cáo, cách chức, buộc thôi việc.",
+   1,
+   "Giải thích: Căn cứ Khoản 2, Điều 7, Quy định số 69-QĐ/TW: Hình thức kỷ luật đối với đảng viên chính thức: Khiển trách, cảnh cáo, cách chức (nếu có chức vụ), khai trừ."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, đảng viên dự bị vi phạm đến mức phải kỷ luật thì áp dụng hình thức nào?",
+   "Chỉ khiển trách.",
+   "Khiển trách, cảnh cáo.",
+   "Khiển trách, cảnh cáo, khai trừ.",
+   "Xóa tên khỏi danh sách đảng viên ngay lập tức.",
+   1,
+   "Giải thích: Căn cứ Khoản 3, Điều 7, Quy định số 69-QĐ/TW: Hình thức kỷ luật đối với đảng viên dự bị: Khiển trách, cảnh cáo."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng có hành vi “Buông lỏng lãnh đạo, chỉ đạo đấu tranh chống suy thoái về tư tưởng chính trị, tự diễn biến, tự chuyển hoá, để đảng viên trong tổ chức đảng vi phạm” gây hậu quả ít nghiêm trọng thì bị kỷ luật bằng hình thức nào?",
+   "Phê bình nghiêm túc trước tổ chức đảng cấp trên.",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Giải tán.",
+   1,
+   ", Giải thích: Căn cứ điểm b, Khoản 1, Điều 8, Quy định số 69-QĐ/TW: Hình thức kỷ luật khiển trách."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng vi phạm một trong các trường hợp nào sau đây gây hậu quả đặc biệt nghiêm trọng thì bị kỷ luật bằng hình thức “Giải tán”?",
+   "Không thực hiện hoặc thực hiện không đầy đủ chủ trương, quy định của Đảng làm tổn hại đến sự đoàn kết thống nhất trong Đảng.",
+   "Chỉ đạo hoặc định hướng đưa thông tin sai lệch chủ trương, quy định của Đảng.",
+   "Đòi thực hiện đa nguyên, đa đảng, tam quyền phân lập, xã hội dân sự, phi chính trị hoá lực lượng vũ trang.",
+   "Buông lỏng lãnh đạo, chỉ đạo đấu tranh chống suy thoái về tư tưởng chính trị, tự diễn biến, tự chuyển hóa, để đảng viên trong tổ chức đảng vi phạm. Vì, nếu nêu như câu D, tổ chức đảng vi phạm đặc biệt nghiêm trọng, đa số hoặc 100% đảng viên trong tổ chức đảng đã suy thoái đặc biệt nghiêm trọng về tư tưởng chính trị, đạo đức, lối sống, thì có đủ căn cứ xem xét kỷ luật giải tán tổ chức đảng đó.",
+   2,
+   ", Giải thích: Căn cứ điểm đ, Khoản 3, Điều 8, Quy định số 69-QĐ/TW: Hậu quả đặc biệt nghiêm trọng, hình thức kỷ luật giải tán."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng bị kỷ luật bằng hình thức \"Giải tán\" khi vi phạm một trong các trường hợp nào sau đây gây hậu quả đặc biệt nghiêm trọng?",
+   "Ban hành quy chế làm việc có nội dung sai trái, trao quyền không đúng quy định của Đảng về trách nhiệm của người đứng đầu, để người đứng đầu lạm quyền, lộng quyền, làm trái quy định.",
+   "Dung túng, bao che, không xử lý kịp thời đảng viên có khuyết điểm dẫn đến đảng viên vi phạm.",
+   "Ban hành nghị quyết chống lại chủ trương, quy định của Đảng, phủ định các nguyên tắc tổ chức và hoạt động của Đảng.",
+   "Ban hành văn bản trái chủ trương, quy định của Đảng, pháp luật của Nhà nước.",
+   2,
+   "Giải thích: Căn cứ điểm c, Khoản 3, Điều 10, Quy định số 69-QĐ/TW: Hậu quả đặc biệt nghiêm trọng, hình thức kỷ luật giải tán."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng có hành vi “Chậm ban hành quy chế làm việc của cấp ủy, tổ chức đảng theo quy định” gây hậu quả ít nghiêm trọng thì bị xử lý kỷ luật bằng hình thức nào?",
+   "Phê bình trước tổ chức đảng cấp trên.",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Giải tán.",
+   1,
+   "Giải thích: Căn cứ điểm a, Khoản 3, Điều 10, Quy định số 69-QĐ/TW: Hậu quả ít nghiêm trọng, hình thức kỷ luật khiển trách."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng buông lỏng lãnh đạo, chỉ đạo xử lý tệ nạn xã hội trên địa bàn thì bị kỷ luật:",
+   "Phê bình.",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Giải tán.",
+   2,
+   "Căn cứ điểm b, Khoản 2, Điều 23, Quy định số 69-QĐ/TW: Hình thức kỷ luật cảnh cáo."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, trường hợp tổ chức đảng “Bao che, không xử lý, xử lý không đúng quy định hoặc không kiến nghị xử lý đảng viên có hành vi chạy chức, chạy quyền, tham nhũng, tiêu cực” thì bị kỷ luật bằng hình thức nào?",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Giải tán.",
+   "Cách chức người đứng đầu tổ chức đảng.",
+   1,
+   "Giải thích: Căn cứ điểm e, Khoản 2, Điều 11, Quy định số 69-QĐ/TW: Hình thức kỷ luật cảnh cáo."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng có hành vi “Không thực hiện đúng kết luận hoặc kiến nghị về kiểm tra, giám sát, thanh tra, kiểm toán của cơ quan có thẩm quyền” gây hậu quả ít nghiêm trọng thì bị xử lý kỷ luật bằng hình thức nào?",
+   "Phê bình nghiêm túc bằng văn bản.",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Giải tán.",
+   1,
+   "Giải thích: Căn cứ điểm đ, Khoản 1, Điều 15, Quy định số 69-QĐ/TW: Hình thức kỷ luật khiển trách."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng thực hiện hành vi “Chỉ đạo chiếm giữ, tiêu hủy tài liệu, vật chứng, làm sai lệch hồ sơ, tài liệu, sửa chữa chứng từ, sổ sách nhằm đối phó cơ quan kiểm tra, giám sát, thanh tra, kiểm toán” thì bị kỷ luật bằng hình thức nào?",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Cách chức tập thể cấp ủy.",
+   "Giải tán.",
+   1,
+   "Giải thích: Căn cứ điểm b, Khoản 2, Điều 15, Quy định số 69-QĐ/TW: Hành vi này có hậu quả nghiêm trọng. Hình thức kỷ luật cảnh cáo."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng có hành vi “Buông lỏng lãnh đạo, quản lý; thiếu kiểm tra, giám sát để phát hiện, xử lý kịp thời tham nhũng, tiêu cực trong tổ chức đảng, cơ quan, đơn vị” gây hậu quả ít nghiêm trọng thì bị kỷ luật bằng hình thức nào?",
+   "Phê bình nghiêm túc trước tổ chức đảng cấp trên.",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Giải tán.",
+   1,
+   "Giải thích: Căn cứ điểm c, Khoản 1, Điều 17, Quy định số 69-QĐ/TW: Hành vi có hậu quả ít nghiêm trọng. Hình thức kỷ luật khiển trách."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, tổ chức đảng thực hiện hành vi “Chỉ đạo chỉ xử lý nội bộ hoặc xử lý về hành chính đối với cá nhân tham nhũng, tiêu cực, có dấu hiệu tội phạm” thì bị kỷ luật bằng hình thức nào?",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Cách chức tập thể cấp ủy.",
+   "Giải tán.",
+   1,
+   "Giải thích: Căn cứ điểm đ, Khoản 2, Điều 17, Quy định số 69-QĐ/TW: Hành vi có hậu quả nghiêm trọng. Hình thức kỷ luật cảnh cáo."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, Đảng viên có hành vi “Bỏ trốn trong quá trình điều tra (kể cả trường hợp cho tại ngoại) để cơ quan có thẩm quyền phải ra lệnh truy nã” thì bị thi hành kỷ luật bằng hình thức nào?",
+   "Cảnh cáo.",
+   "Cách chức.",
+   "Khai trừ.",
+   "Tùy mức độ hậu quả để xem xét cảnh cáo hoặc cách chức.",
+   2,
+   "Giải thích: Căn cứ điểm h, Khoản 3, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả rất nghiêm trọng. Hình thức kỷ luật khai trừ."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, đảng viên là người đứng đầu hoặc cấp phó của người đứng đầu thiếu trách nhiệm, không tổ chức quán triệt, tuyên truyền về công tác phòng, chống tội phạm theo chức trách được giao, gây hậu quả ít nghiêm trọng thì bị kỷ luật bằng hình thức nào?",
+   "Phê bình nghiêm túc trước chi bộ.",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "Cách chức.",
+   1,
+   "Căn cứ điểm b, Khoản 1, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả ít nghiêm trọng. Hình thức kỷ luật khiển trách."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm Đảng viên có hành vi “Để vợ (chồng), con lợi dụng chức vụ, vị trí công tác của mình tổ chức, thực hiện hoạt động vi phạm pháp luật nghiêm trọng” thì bị kỷ luật bằng hình thức nào?",
+   "Khiển trách.",
+   "Cảnh cáo hoặc Cách chức (nếu có chức vụ).",
+   "Khai trừ.",
+   "Chỉ bị xử lý kỷ luật khi bản thân đảng viên có tham gia trực tiếp.",
+   1,
+   "Căn cứ điểm b, Khoản 2, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả nghiêm trọng. Hình thức kỷ luật cảnh cáo hoặc kỷ luật cách chức (nếu có chức vụ)."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW, ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm hành vi “Bỏ lọt tội phạm, cản trở, gây khó khăn, trở ngại trong điều tra, truy tố, xét xử, thi hành án” của đảng viên bị kỷ luật theo hình thức nào?",
+   "Khiển trách.",
+   "Cảnh cáo hoặc cách chức (nếu có chức vụ).",
+   "Phạt hành chính và phê bình.",
+   "Khai trừ ngay lập tức.",
+   1,
+   "Căn cứ điểm d, Khoản 2, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả nghiêm trọng. Hình thức kỷ luật cảnh cáo hoặc kỷ luật cách chức (nếu có chức vụ)."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, đảng viên thực hiện hành vi “Bảo kê, bao che, tiếp tay cho hoạt động vi phạm pháp luật” sẽ bị xử lý kỷ luật như thế nào?",
+   "Khiển trách.",
+   "Cảnh cáo hoặc Cách chức (nếu có chức vụ).",
+   "Phê bình và cắt thi đua năm đó.",
+   "Tước danh hiệu đảng viên.",
+   1,
+   "Căn cứ điểm h, Khoản 2, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả nghiêm trọng. Hình thức kỷ luật cảnh cáo hoặc kỷ luật cách chức (nếu có chức vụ)."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, Đảng viên có hành vi “Giấu giếm, không báo cáo hoặc sửa chữa, làm sai lệch, tiêu hủy chứng cứ, hồ sơ, tài liệu vụ án” thì bị thi hành kỷ luật bằng hình thức:",
+   "Cảnh cáo.",
+   "Cách chức.",
+   "Khai trừ.",
+   "Đình chỉ sinh hoạt đảng 12 tháng.",
+   2,
+   "Căn cứ điểm e, Khoản 3, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả rất nghiêm trọng. Hình thức kỷ luật khai trừ."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, đảng viên bị xử lý kỷ luật bằng hình thức \"Khai trừ\" nếu vi phạm một trong các trường hợp đặc biệt nghiêm trọng nào sau đây?",
+   "Báo cáo không trung thực tình hình tội phạm trên địa bàn.",
+   "Tham mưu quyết định tạm giữ, tạm giam trái quy định pháp luật.",
+   "Không quyết định điều tra, khởi tố, truy tố, xét xử dẫn đến hết thời hiệu xử lý vụ việc vi phạm.",
+   "Thiếu trách nhiệm trong xử lý tin báo tố giác tội phạm.",
+   2,
+   "Căn cứ điểm g, Khoản 3, Điều 36, Quy định số 69-QĐ/TW: Hành vi có hậu quả rất nghiêm trọng. Hình thức kỷ luật khai trừ."
+  ],
+  [
+   "Theo Quy định số 69-QĐ/TW ngày 06/7/2022 của Bộ Chính trị về kỷ luật tổ chức đảng, đảng viên vi phạm, đảng viên có hành vi “Đánh bạc hoặc sử dụng các chất ma túy hoặc tham gia các tệ nạn xã hội khác” thì bị kỷ luật bằng hình thức nào?",
+   "Khiển trách.",
+   "Cảnh cáo hoặc cách chức (nếu có chức vụ).",
+   "Khai trừ.",
+   "Phê bình nghiêm túc trước chi bộ.",
+   1,
+   "Căn cứ điểm a, Khoản 2, Điều 49, Quy định số 69-QĐ/TW: Hành vi có hậu quả nghiêm trọng. Hình thức kỷ luật cảnh cáo hoặc kỷ luật cách chức (nếu có chức vụ)."
+  ],
+  [
+   "Đảng viên thực hiện hành vi “Chủ mưu, khởi xướng, tổ chức đánh bạc dưới mọi hình thức” thì bị xử lý kỷ luật bằng hình thức nào sau đây?",
+   "Khiển trách.",
+   "Cảnh cáo.",
+   "CÂU HỎI TRẮC NGHIỆM VỀ QUY TRÌNH KIỂM TRA, GIÁM SÁT, THI HÀNH KỶ LUẬT ĐẢNG, GIẢI QUYẾT TỐ CÁO, KHIẾU NẠI KỶ LUẬT",
+   "Khai trừ.",
+   3,
+   "Căn cứ điểm đ, Khoản 3, Điều 49, Quy định số 69-QĐ/TW: Hành vi có hậu quả rất nghiêm trọng. Hình thức kỷ luật khai trừ."
+  ],
+  [
+   "Đối tượng cấp ủy được áp dụng của các quy trình ban hành kèm theo Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở là những cấp nào?",
+   "Chỉ áp dụng đối với cấp Trung ương và cấp tỉnh.",
+   "Áp dụng đối với cấp huyện và cấp cơ sở.",
+   "Cấp ủy tỉnh và tương đương đến cơ sở.",
+   "Chỉ áp dụng cho các chi bộ trực thuộc cơ sở.",
+   2,
+   "Căn cứ Điều 2, Quyết định số 89-QĐ/TW."
+  ],
+  [
+   "Theo Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở,  Quy trình kiểm tra chấp hành chủ trương, quy định của Đảng, Trưởng đoàn kiểm tra là đối tượng nào?",
+   "Một đảng viên có kinh nghiệm trong cơ quan kiểm tra.",
+   "Cấp ủy viên do ban thường vụ phân công (nơi không có ban thường vụ thì do cấp ủy phân công).",
+   "Lãnh đạo văn phòng cấp ủy cùng cấp.",
+   "Một chuyên viên của cơ quan giúp việc cấp ủy.",
+   1,
+   "Căn cứ Khoản 1, Mục I (Bước chuẩn bị), Quy trình kiểm tra chấp hành chủ trương, quy định của Đảng."
+  ],
+  [
+   "Theo Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở, Sau khi có kết luận giám sát chuyên đề, cơ quan/cá nhân nào có trách nhiệm đôn đốc đối tượng giám sát thực hiện kết luận?",
+   "Văn phòng cấp ủy cùng cấp.",
+   "Ban Tổ chức cấp ủy.",
+   "Ủy ban kiểm tra cấp ủy cùng cấp và đồng chí cấp ủy viên theo dõi địa bàn, lĩnh vực.",
+   "Thủ trưởng cơ quan hành chính cùng cấp.",
+   2,
+   "Căn cứ Khoản 5, Mục III (Bước kết thúc), Quy trình giám sát chuyên đề (Kèm theo Quyết định 89-QĐ/TW). Quy trình quy định sự phối hợp giữa cơ quan chuyên môn là UBKT và cá nhân cấp ủy viên phụ trách địa bàn để đảm bảo kết luận giám sát được thực thi nghiêm túc."
+  ],
+  [
+   "Căn cứ Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở, Theo Quy trình kiểm tra khi có dấu hiệu vi phạm, cơ quan nào có nhiệm vụ tham mưu thành lập đoàn kiểm tra?",
+   "Ủy ban kiểm tra hoặc cơ quan, đơn vị giúp việc cấp ủy.",
+   "Cơ quan Cảnh sát điều tra cùng cấp.",
+   "Đảng ủy cơ sở nơi đảng viên sinh hoạt.",
+   "Ban Tuyên giáo cùng cấp.",
+   0,
+   "Căn cứ Khoản 1, Mục I (Bước chuẩn bị), Quy trình kiểm tra khi có dấu hiệu vi phạm (Kèm theo Quyết định 89-QĐ/TW). Quy trình quy định UBKT hoặc các cơ quan tham mưu giúp việc cấp ủy căn cứ vào kết quả nắm tình hình, giám sát để đề xuất thành lập đoàn kiểm tra khi phát hiện dấu hiệu vi phạm."
+  ],
+  [
+   "Theo Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở, Trong Quy trình thi hành kỷ luật đảng, đối tượng vi phạm có trách nhiệm gì trong bước thẩm tra, xác minh?",
+   "Chờ đợi đoàn kiểm tra đến lấy lời khai",
+   "Chuẩn bị kiểm điểm bằng văn bản và hồ sơ, tài liệu có liên quan gửi cấp ủy, ban thường vụ cấp ủy (qua đoàn kiểm tra).",
+   "Tự quyết định hình thức kỷ luật cho mình.",
+   "Không cần làm gì nếu đã có kết luận kiểm tra trước đó.",
+   1,
+   "Căn cứ Khoản 2, Mục II (Bước tiến hành), Quy trình thi hành kỷ luật đảng (Kèm theo Quyết định 89-QĐ/TW). Quy trình quy định Đảng viên hoặc tổ chức đảng vi phạm phải chủ động giải trình, kiểm điểm và cung cấp bằng chứng cho đoàn kiểm tra để làm rõ nội dung vi phạm."
+  ],
+  [
+   "Căn cứ Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở, Trường hợp đoàn kiểm tra thi hành kỷ luật phát hiện nội dung vi phạm mới hoặc cần thay đổi thành viên đoàn thì Trưởng đoàn phải làm gì?",
+   "Tự mình quyết định và ghi vào biên bản.",
+   "Tiếp tục làm việc và báo cáo sau khi kết thúc kiểm tra.",
+   "Báo cáo ban thường vụ cấp ủy hoặc cấp ủy xem xét, quyết định.",
+   "Thông báo cho đối tượng vi phạm biết sự thay đổi.",
+   2,
+   "Căn cứ Khoản 3, Mục II (Bước tiến hành), Quy trình thi hành kỷ luật đảng (Kèm theo Quyết định 89-QĐ/TW). Quy trình quy định việc thay đổi thành viên đoàn kiểm tra thuộc thẩm quyền của cấp ban hành Quyết định (kiểm tra) thi hành kỷ luật. Trưởng đoàn phải báo cáo và được cấp ban hành quyết định."
+  ],
+  [
+   "Căn cứ Quyết định số 89-QĐ/TW ngày 01/12/2022 của BCH Trung ương về ban hành quy trình kiểm tra, giám sát, thi hành kỷ luật của đảng, giải quyết tố cáo, khiếu nại kỷ luật đảng của cấp ủy tỉnh và tương đương đến cơ sở. Sau khi kết thúc Quy trình kiểm tra hoặc thi hành kỷ luật, hồ sơ vụ việc phải được bàn giao cho cơ quan nào để lưu trữ theo quy định?",
+   "Ủy ban kiểm tra cấp trên.",
+   "Văn phòng cấp ủy.",
+   "Ban nội chính cùng cấp.",
+   "Đoàn kiểm tra tự lưu giữ tại đơn vị mình.",
+   1,
+   "Căn cứ Khoản 4, Mục III (Bước kết thúc) của Quy trình kiểm tra khi có dấu hiệu vi phạm và Quy trình thi hành kỷ luật đảng (Kèm theo Quyết định 89-QĐ/TW). Quy trình quy định Văn phòng cấp ủy là nơi lưu trữ tập trung các hồ sơ nghiệp vụ để đảm bảo tính thống nhất và bảo mật theo quy định của Đảng."
+  ],
+  [
+   "Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng ban hành tổng cộng bao nhiêu quy trình thực hiện kiểm tra, giám sát và kỷ luật đảng của Ủy ban kiểm tra các cấp?",
+   "05 quy trình.",
+   "06 quy trình.",
+   "07 quy trình.",
+   "08 quy trình.",
+   2,
+   "Căn cứ Điều 1, Quyết định số 354-QĐ/UBKTTW. Quyết định này ban hành kèm theo 07 quy trình cụ thể áp dụng cho ủy ban kiểm tra các cấp trong các hoạt động nghiệp vụ như: (1) Giám sát chuyên đề đối với tổ chức đảng, đảng viên; (2) Kiểm tra khi có dấu hiệu vi phạm đối với tổ chức đảng, đảng viên; (3) Kiểm tra tổ chức đảng cấp dưới thực hiện nhiệm vụ kiểm tra, giám sát và thi hành kỷ luật đảng; (4) Kiểm tra tài chính đảng; (5) Giải quyết tố cáo tổ chức đảng, đảng viên; (6) Xem xét, thi hành kỷ luật đối với tổ chức đảng, đảng viên vi phạm; (7) Giải quyết khiếu nại kỷ luật đảng đối với đảng viên."
+  ],
+  [
+   "Căn cứ Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng, Theo Quy trình giám sát chuyên đề, thời gian giám sát đối với cấp tỉnh, thành và tương đương là bao nhiêu ngày?",
+   "Không quá 30 ngày.",
+   "Không quá 45 ngày.",
+   "Không quá 60 ngày.",
+   "Không quá 90 ngày.",
+   1,
+   "Căn cứ Khoản 1, Mục I (Bước chuẩn bị) của Giám sát chuyên đề đối với tổ chức đảng, đảng viên (Kèm theo Quyết định 354-QĐ/UBKTTW). Quy trình quy định thời gian giám sát đối với cấp Trung ương không quá 60 ngày; cấp tỉnh, thành không quá 45 ngày; cấp huyện, quận không quá 30 ngày và cấp cơ sở không quá 20 ngày. Trường hợp cần thiết, chủ thể giám sát có thể quyết định gia hạn thời gian giám sát nhưng không quá 1/3 thời gian giám sát đối với từng cấp theo quy định."
+  ],
+  [
+   "Trong các quy trình (1) Giám sát chuyên đề đối với tổ chức đảng, đảng viên; (2) Kiểm tra khi có dấu hiệu vi phạm đối với tổ chức đảng, đảng viên; (3) Kiểm tra tổ chức đảng cấp dưới thực hiện nhiệm vụ kiểm tra, giám sát và thi hành kỷ luật đảng; (4) Kiểm tra tài chính đảng của Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng, trường hợp cần thiết phải gia hạn thời gian kiểm tra, giám sát thì thời gian gia hạn tối đa là bao nhiêu?",
+   "Không quá 10 ngày.",
+   "Không quá 15 ngày.",
+   "Không quá 1/3 thời gian quy định của từng cấp.",
+   "Không quá 1/2 thời gian quy định của từng cấp.",
+   1,
+   "Căn cứ Khoản 1, Mục I (Bước chuẩn bị) của 04 quy trình (1) Giám sát chuyên đề đối với tổ chức đảng, đảng viên; (2) Kiểm tra khi có dấu hiệu vi phạm đối với tổ chức đảng, đảng viên; (3) Kiểm tra tổ chức đảng cấp dưới thực hiện nhiệm vụ kiểm tra, giám sát và thi hành kỷ luật đảng; (4) Kiểm tra tài chính đảng;  (Kèm theo Quyết định 354-QĐ/UBKTTW). 04 Quy trình quy định trường hợp cần thiết, chủ thể giám sát có thể quyết định gia hạn thời gian giám sát nhưng không quá 1/3 thời gian giám sát đối với từng cấp theo quy định."
+  ],
+  [
+   "Căn cứ Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng. Theo Quy trình kiểm tra tổ chức đảng, đảng viên khi có dấu hiệu vi phạm, ai là người có thẩm quyền ký và ban hành quyết định, kế hoạch kiểm tra?",
+   "Trưởng đoàn kiểm tra.",
+   "Thành viên Ủy ban kiểm tra phụ trách địa bàn.",
+   "Thường trực ủy ban (hoặc Ủy ban kiểm tra nơi không có thường trực).",
+   "Chánh Văn phòng Ủy ban kiểm tra.",
+   2,
+   "Căn cứ Khoản 1, Mục I (Bước chuẩn bị) của Quy trình Kiểm tra khi có dấu hiệu vi phạm đối với tổ chức đảng, đảng viên (Kèm theo Quyết định 354-QĐ/UBKTTW). Quy trình quy định thường trực ủy ban kiểm tra sẽ xem xét và thực hiện việc ký ban hành quyết định cùng kế hoạch kiểm tra để triển khai đoàn công tác."
+  ],
+  [
+   "Căn cứ Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng. Mốc thời gian (thời kỳ) thực hiện kiểm tra đối với Quy trình kiểm tra tài chính đảng là bao lâu?",
+   "Không quá 02 năm gần nhất.",
+   "Không quá 03 năm gần nhất.",
+   "Không quá 05 năm gần nhất.",
+   "Theo toàn bộ nhiệm kỳ của cấp ủy đó.",
+   2,
+   "Căn cứ Khoản 1, Mục I (Bước chuẩn bị) của Quy trình Kiểm tra tài chính đảng (Kèm theo Quyết định 354-QĐ/UBKTTW). Quy trình quy định Mốc thời gian kiểm tra không quá 05 năm gần nhất."
+  ],
+  [
+   "Căn cứ Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng, Sau khi ban hành thông báo kết luận giải quyết tố cáo, cơ quan nào có nhiệm vụ phối hợp Đoàn kiểm tra thông báo kết quả cho người tố cáo?",
+   "Đơn vị phụ trách tiếp nhận, xử lý đơn thư hoặc cán bộ phụ trách tiếp dân.",
+   "Cơ quan Công an cùng cấp.",
+   "Văn phòng cấp ủy nơi người tố cáo sinh hoạt.",
+   "Đoàn kiểm tra tự thực hiện bằng cách gửi bưu điện mà không cần phối hợp.",
+   0,
+   "Căn cứ Khoản 4, Mục III (Bước kết thúc) của Quy trình giải quyết tố cáo tổ chức đảng, đảng viên (Kèm theo Quyết định 354-QĐ/UBKTTW). Quy định “Đoàn kiểm tra phối hợp với đơn vị phụ trách tiếp nhận, xử lý đơn thư hoặc cán bộ phụ trách tiếp dân của ủy ban thông báo kết luận bằng hình thức thích hợp cho người tố cáo biết”."
+  ],
+  [
+   "Căn cứ Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng, Đối với Quy trình xem xét, thi hành kỷ luật, nếu ủy ban kiểm tra không trực tiếp công bố quyết định kỷ luật thì có thể xử lý như thế nào?",
+   "Niêm yết công khai tại trụ sở cơ quan.",
+   "Đăng tải trên các phương tiện thông tin đại chúng.",
+   "Ủy quyền cho tổ chức đảng có thẩm quyền công bố quyết định.",
+   "Gửi văn bản trực tiếp cho đảng viên qua đường bưu điện mà không cần công bố.",
+   2,
+   "Căn cứ Khoản 4, Mục III (Bước kết thúc), Quy trình xem xét, thi hành kỷ luật đối với tổ chức đảng, đảng viên vi phạm. (Kèm theo Quyết định 354-QĐ/UBKTTW). Quy định “Thành viên ủy ban chỉ đạo và đại diện đoàn kiểm tra công bố quyết định kỷ luật theo thẩm quyền, hoặc ủy ban ủy quyền cho tổ chức đảng có thẩm quyền công bố quyết định kỷ luật đến đối tượng vi phạm”."
+  ],
+  [
+   "Căn cứ Quyết định số 354-QĐ/UBKTTW, ngày 22/12/2021 của UBKT Trung ương về ban hành các quy trình thực hiện kiểm tra, giám sát và thi hành kỷ luật Đảng, Khi kết thúc một quy trình kiểm tra hoặc giám sát, Đoàn kiểm tra/giám sát có bắt buộc phải họp rút kinh nghiệm không?",
+   "Có, trưởng đoàn phải có văn bản nhận xét, đánh giá từng thành viên đoàn.",
+   "Không bắt buộc, tùy vào yêu cầu của Phó Chủ nhiệm chỉ đạo.",
+   "Chỉ thực hiện khi có thành viên trong đoàn vi phạm kỷ luật.",
+   "Chỉ thực hiện đối với các vụ việc đặc biệt nghiêm trọng.",
+   0,
+   "Căn cứ Khoản 5, Mục III (Bước kết thúc) của 07 Quy trình (Kèm theo Quyết định 354-QĐ/UBKTTW). Quy định “Đoàn kiểm tra họp rút kinh nghiệm; trưởng đoàn có văn bản nhận xét, đánh giá từng thành viên đoàn kiểm tra, gửi người đứng đầu các đơn vị có cán bộ tham gia đoàn,…”."
+  ]
+ ]
+}
